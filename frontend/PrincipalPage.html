@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Página principal</title>
+        <!--Font de google fonts-->
+        <!--Pixelada, está sometida a cambios si no gustase al grupo-->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400..700&display=swap" rel="stylesheet">
+
+        <!--Link a la hoja de estilos css-->
+        <link rel="stylesheet" href="../frontend/css/style.css"> <!--Los dos puntos son la raíz de proyecto-->
+    </head>
+    
+    <body>
+        <main class="main-container">
+            
+            <!--
+                --------------RIGHT----------------
+                Esta parte se refiere a toda la sección derecha: En todos los enlaces la ESTRUCTURA de
+                la derecha será fija y no variable
+                Se divide en 2 partes.
+                    1)  Contendor de la descripción del pokemon. "description-container" Se divide en 2 secciones 
+                        1-.  Contenedor del nombre y género/sexo del pokemon (HAY QUE BUSCAR DOS IMAGENES PIXEL-ART PARA LOS GÉNEROS)
+                        2-.  Contenedor del nivel del pokemon.
+                    2)  Contenedor de la imagen del pokemon. 
+            -->
+            <div class="right-container">
+
+                <!--Primera parte: Descipción básica del pokemon (Nombre, sexo y nivel)-->
+                <div class="description-container">
+                    <div id="name-and-gender">
+                        <span class="pokemon-name">Bulbasaur</span>
+                        <img src="../frontend/assets/female-simbol.jpg" alt="a female simbol">
+                    </div>
+                    <div id="level">
+                        <p class="pokemon-level">    
+                            <span class="lv.">Lv. </span>100
+                        </p>
+                    </div>
+                </div>
+
+                <!--
+                    Segunda parte: Imagen del pokemon.
+                         la clase "pokemon-img-container" tiene el fondo del pokemon y contiene dentro de sí:
+                            1) Una capa negra opaca para que resalte la imagen principal.
+                            2) La imagen del pokemon. Todas deben ser del mismo tamaño.
+                -->
+                <div class="pokemon-img-container">
+                    <div id="black-layer"></div>
+                    <img src="../frontend/assets/bulbasaur.png" alt="a bulbasaur image">
+                </div>
+            </div>
+
+
+
+            <!-- ---------LEFT---------------
+                Toda la parte de la izquierda de la página: Ocupa el 55% de todo el ancho disponible.
+                Esta sección se divide en dos partes: 
+                    1)  El grid (cuadriculas) que funciona como un menú 
+                        de selección de Pokemons. Debe ocupar el 92% del alto disponible
+                    2)  Un "pseudo-menú" de selección con dos interactuables y una fija. Debe ocupar el 8%
+                        del alto disponible. 
+            -->
+            <div class="left-container">
+                <!--
+                    Primera parte: Menú de selección pokemon. Ocupa 92% del alto disponible. 
+                    Es una cuadricula con 6 elementos agrupados en la clase "pokemon-box".
+                    ->Cada pokemon-box debe tener la estructura del template que pasé al ws (Imagen, nombre, lvl...)
+                      Al presionar con alguno debe redirigir a los datos del pokemon manteniendo la estructura de la derecha.
+                    Todavía no está lista la clase "pokemon-content"  
+                -->
+                <nav class="grid-container">
+                    <!---->
+                    <div class="pokemon-box">
+                        <div class="pokemon-content"></div>
+                    </div>
+                    <div class="pokemon-box">
+                        <div class="pokemon-content"></div>
+                    </div>
+                    <div class="pokemon-box">
+                        <div class="pokemon-content"></div>
+                    </div>
+                    <div class="pokemon-box">
+                        <div class="pokemon-content"></div>
+                    </div>
+                    <div class="pokemon-box">
+                        <div class="pokemon-content"></div>
+                    </div>
+                    <div class="pokemon-box">
+                        <div class="pokemon-content"></div>
+                    </div>
+                </nav>
+
+                <!--
+                    Se refiere al "pseudo-menú" de abajo del todo. 
+                    La primera ópción no es interactuable solamente dice ""
+                -->
+                <nav class="menu">
+                    <div id="choose-a-pokemon-box">
+                        <p>Escoge un pokemon</p>
+                    </div>
+                    <div>Volver</div>
+                    <div>Cerrar</div>
+                </nav>
+
+            </div>
+
+        </main>
+
+    </body>
+    
+</html>
