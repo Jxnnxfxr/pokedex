@@ -31,6 +31,7 @@ html, body{
 /* Sección de información superior*/
 .description-container {
     width: 70%;
+    z-index: 3;                               
 }
 
 .description-container > #name-and-gender {
@@ -78,6 +79,11 @@ html, body{
 .pokemon-level > span{
     font-family: "Pixelify Sans", sans-serif;
     font-size: 1.6rem;
+}
+
+.description-container >  #hp-bar{
+    width: 60%;
+    height: auto;
 }
 
 /*Sección de la imagen*/
@@ -168,4 +174,9 @@ html, body{
 .main-container > .left-container > .menu > #choose-a-pokemon-box > p{
     font-family: "Pixelify Sans", sans-serif;
     font-size: 2.5rem;
+}
+.main-container > .left-container > .menu > #close-x {
+    font-family: "Pixelify Sans", sans-serif;
+    font-size: 5rem;
+    color: red;
 }
