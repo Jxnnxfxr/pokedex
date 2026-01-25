@@ -1,0 +1,41 @@
+{
+  "pokemons": [
+    {
+      "id": 1,
+      "name": "Totodile",
+      "type": ["Water"],
+      "level": 12
+    },
+    {
+      "id": 2,
+      "name": "Kadabra",
+      "type": ["Psychic"],
+      "level": 28
+    },
+    {
+      "id": 3,
+      "name": "Flameling",
+      "type": ["Fire"],
+      "level": 18
+    },
+    {
+      "id": 4,
+      "name": "Leafrox",
+      "type": ["Grass", "Rock"],
+      "level": 22
+    },
+    {
+      "id": 5,
+      "name": "Voltibu",
+      "type": ["Electric"],
+      "level": 16
+    },
+    {
+      "id": 6,
+      "name": "Aqualyte",
+      "type": ["Water", "Ice"],
+      "level": 25
+    }
+  ]
+}
+
