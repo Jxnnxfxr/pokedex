@@ -144,18 +144,81 @@ html, body{
 /*Cuadricula grid: Contenedores de los pokemons*/
 .main-container > .left-container > .grid-container > .pokemon-box{
     background-color: #18e0f62b;
-    border-radius: 100px;
+    border-radius: 60px;
     border-top-left-radius: 10px;
     border-bottom-right-radius: 10px;
-    border: 5px solid #18dfe6;
+    border: 4px solid #18dfe6;
+    cursor:  pointer;
+    padding-left: 20px;
 }
 .main-container > .left-container > .grid-container > .pokemon-box:hover{
     background-color: #18e0f691;
     border: 5px solid #5d6264;
+    transform: scale(1.02);
 }
-.main-container > .left-container > .grid-container > .pokemon-box > .pokemon-content-up >img{
+
+/*Izquierda: parte de arriba de la caja de selección del pokemon*/
+.main-container > .left-container > .grid-container > .pokemon-box >.pokemon-content-up {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    height: 60%;
+}
+
+.main-container > .left-container > .grid-container > .pokemon-box > .pokemon-content-up > img{
     width: 25%;
 }
+.main-container > .left-container > .grid-container > .pokemon-box > .pokemon-content-up > .name-sex {
+    flex-grow: 1;
+    display: flex;
+    align-items: center;
+}
+
+.main-container > .left-container > .grid-container > .pokemon-box > .pokemon-content-up > .name-sex>.poke-name {
+    font-size: 2.5rem;
+    color: white;
+    font-family: "Pixelify Sans", sans-serif;
+    text-shadow: 1px 1px 2px black;
+}
+
+.main-container > .left-container > .grid-container > .pokemon-box > .pokemon-content-up > .name-sex>.sex-icon {
+    width: 15%;
+    height: auto;
+}
+/*Izquierda: parte de abajo de la caja de selección del pokemon*/
+.pokemon-content-down {
+    display: flex;
+}
+
+.poke-lvl {
+    font-family: "Pixelify Sans", sans-serif;
+    color: #fff;
+    font-size: 1.6rem;
+    font-style: italic;
+}
+
+.hp-container {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    width: 70%;
+    padding-top: 10px;
+}
+
+.hp-bar-img {
+    padding-left: 2rem;
+    width: 100%;
+    height: 12px;
+}
+
+.hp-text {
+    font-family: "Pixelify Sans", sans-serif;
+    font-size: 20px;
+    font-style: italic;
+    color: white;
+    margin-top: 2px;
+}
+
 
 /*Izquierda: Menú para retroceder o cancelar*/
 .main-container > .left-container > .menu{
