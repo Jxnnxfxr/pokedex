@@ -1,0 +1,6 @@
+# Perfil 'mock': permite demostrar el CRUD sin MongoDB.
+# Se activa con: -Dspring-boot.run.profiles=mock
+spring:
+  profiles: mock
+server:
+  port: 8080
