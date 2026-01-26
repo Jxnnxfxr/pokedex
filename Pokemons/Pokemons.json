@@ -38,12 +38,12 @@
     },
     {
       "_id": 5,
-      "nombre": "Garchomp",
+      "nombre": "Chimchar",
       "sexo": "Hembra",
-      "hp": 210,
-      "tipo": ["Dragón", "Tierra"],
-      "naturaleza": "Firme",
-      "descripcion": "pokemon dragon extremadamente feroz"
+      "hp": 95,
+      "tipo": ["Fuego"],
+      "naturaleza": "Alegre",
+      "descripcion": "Pokémon de tipo Fuego muy ágil, usa su velocidad y llamas para atacar sin descanso."
     },
     {
       "_id": 6,
