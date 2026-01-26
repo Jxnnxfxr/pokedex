@@ -84,6 +84,7 @@ html, body{
 .description-container >  #hp-bar{
     width: 60%;
     height: auto;
+    margin-top: 20px;
 }
 
 /*Sección de la imagen*/
@@ -182,8 +183,9 @@ html, body{
 }
 
 .main-container > .left-container > .grid-container > .pokemon-box > .pokemon-content-up > .name-sex>.sex-icon {
-    width: 15%;
+    width: 12%;
     height: auto;
+    padding-left: 10px;
 }
 /*Izquierda: parte de abajo de la caja de selección del pokemon*/
 .pokemon-content-down {
@@ -238,8 +240,17 @@ html, body{
     font-family: "Pixelify Sans", sans-serif;
     font-size: 2.5rem;
 }
-.main-container > .left-container > .menu > #close-x {
+.main-container > .left-container > .menu > #bottons{
+    display: flex;
+
+}
+.main-container > .left-container > .menu > #bottons>  #close-x {
     font-family: "Pixelify Sans", sans-serif;
     font-size: 5rem;
     color: red;
+}
+.main-container > .left-container > .menu > #bottons>  #back{
+    font-family: "Pixelify Sans", sans-serif;
+    font-size: 3rem;
+    color: rgb(43, 40, 221);
 }
