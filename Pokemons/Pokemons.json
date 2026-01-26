@@ -1,41 +1,58 @@
 {
   "pokemons": [
     {
-      "id": 1,
-      "name": "Totodile",
-      "type": ["Water"],
-      "level": 12
+      "_id": 1,
+      "nombre": "bulbasur",
+      "sexo": "Macho",
+      "hp": 110,
+      "tipo": ["Planta", "Veneno"],
+      "naturaleza": "Tranquilo",
+      "descripcion": "pokemon tranquilo y alegre"
     },
     {
-      "id": 2,
-      "name": "Kadabra",
-      "type": ["Psychic"],
-      "level": 28
+      "_id": 2,
+      "nombre": "Totodile",
+      "sexo": "Macho",
+      "hp": 125,
+      "tipo": ["Agua"],
+      "naturaleza": "Alegre",
+      "descripcion": "pokemon con una mordida potente"
     },
     {
-      "id": 3,
-      "name": "Flameling",
-      "type": ["Fire"],
-      "level": 18
+      "_id": 3,
+      "nombre": "Luxray",
+      "sexo": "Macho",
+      "hp": 170,
+      "tipo": ["Electrico"],
+      "naturaleza": "Firme",
+      "descripcion": "pokemon electrico con una velocidad alta"
     },
     {
-      "id": 4,
-      "name": "Leafrox",
-      "type": ["Grass", "Rock"],
-      "level": 22
+      "_id": 4,
+      "nombre": "Kadabra",
+      "sexo": "Hembra",
+      "hp": "95",
+      "tipo": ["Psíquico"],
+      "naturaleza": "Miedoso",
+      "descripcion": "pokemon psíquico con gran inteligencia"
     },
     {
-      "id": 5,
-      "name": "Voltibu",
-      "type": ["Electric"],
-      "level": 16
+      "_id": 5,
+      "nombre": "Garchomp",
+      "sexo": "Hembra",
+      "hp": 210,
+      "tipo": ["Dragón", "Tierra"],
+      "naturaleza": "Firme",
+      "descripcion": "pokemon dragon extremadamente feroz"
     },
     {
-      "id": 6,
-      "name": "Aqualyte",
-      "type": ["Water", "Ice"],
-      "level": 25
+      "_id": 6,
+      "nombre": "Incineroar",
+      "sexo": "Macho",
+      "hp": 190,
+      "tipo": ["Fuego", "Siniestro"],
+      "naturaleza": "Osado",
+      "descripcion": "pokemon fuego con un gran espiritu de pelea"
     }
   ]
 }
-
