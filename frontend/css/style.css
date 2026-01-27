@@ -9,7 +9,9 @@ html, body{
     height: 100%;
     overflow: hidden;
     --black-color: #171516;
+    --main-font-family: "Pixelify Sans", sans-serif;
 }
+
 .main-container {
     display: grid;
     grid-template-columns: 45% 55%; 
@@ -18,6 +20,24 @@ html, body{
     height: 100vh;
     overflow: hidden;
 }
+
+
+/*----Animaciones-------*/
+/*
+Animación de los pokemons ajsdh para que "floten"
+*/
+@keyframes float { 
+    0% {
+        transform: translateY(0px);
+    }
+    50% {
+        transform: translateY(-5px);
+    }
+    100% {
+        transform: translateY(0px);
+    }
+}
+
 
 /*RIIIIGHHHHHTTTTTTTT*/
 .right-container {
@@ -28,13 +48,13 @@ html, body{
     background-color: #fff;
 }
 
-/* Sección de información superior*/
-.description-container {
-    width: 70%;
+/* --------Sección de información superior*/
+.right-container >.description-container {
+    width: 65%;
     z-index: 3;                               
 }
 
-.description-container > #name-and-gender {
+.right-container > .description-container > #name-and-gender {
     position: relative;
     display: flex;
     align-items: center;
@@ -46,25 +66,32 @@ html, body{
     z-index: 3;
 }
 
-.description-container > #name-and-gender >.pokemon-name {
-    color: greenyellow;
+.right-container > .description-container > #name-and-gender >.pokemon-name {
+    color: #4dff62;
     text-shadow: 2px 2px #000;
-    font-family: "Pixelify Sans", sans-serif;
-    font-size: 2.5rem;
+    font-family: var(--main-font-family);
+    font-size: 3rem;
+    font-style: italic;
+    text-transform: uppercase;
     margin-left: 10px;
 }
 
-.description-container > #name-and-gender > img {
-    height: 50px;
+.right-container > .description-container > #name-and-gender > img {
+    height: 35px;
     width: auto;
 }
+.right-container > .description-container > #name-and-gender > #simbol-gender{
+    margin-left: auto; 
+    margin-right: 15px;
+    height: 35px;
+}
 
-.description-container > #level {
+.right-container > .description-container > #level {
     position: relative;
     padding: 10px 30px;
     border: 4px solid #000;
     border-top: 0px;
-    width: 60%;
+    width: 55%;
     border-top-right-radius: 80px;
     border-bottom-right-radius: 80px;
     z-index: 3;
@@ -72,13 +99,15 @@ html, body{
 }
 
 .pokemon-level {
-    font-family: "Pixelify Sans", sans-serif;
-    font-size: 2rem;
+    font-family: var(--main-font-family);
+    font-size: 3rem;
+    font-style: italic;
 }
 
 .pokemon-level > span{
-    font-family: "Pixelify Sans", sans-serif;
-    font-size: 1.6rem;
+    font-family: var(--main-font-family);
+    font-size: 2rem;
+    font-style: italic;
 }
 
 .description-container >  #hp-bar{
@@ -87,7 +116,7 @@ html, body{
     margin-top: 20px;
 }
 
-/*Sección de la imagen*/
+/*------Sección de la imagen*/
 .pokemon-img-container {
     flex-grow: 1;
     display: flex;
@@ -159,6 +188,8 @@ html, body{
 }
 
 /*Izquierda: parte de arriba de la caja de selección del pokemon*/
+
+
 .main-container > .left-container > .grid-container > .pokemon-box >.pokemon-content-up {
     display: flex;
     align-items: center;
@@ -168,6 +199,7 @@ html, body{
 
 .main-container > .left-container > .grid-container > .pokemon-box > .pokemon-content-up > img{
     width: 25%;
+    animation: float 2s ease-in-out infinite;
 }
 .main-container > .left-container > .grid-container > .pokemon-box > .pokemon-content-up > .name-sex {
     flex-grow: 1;
@@ -178,7 +210,7 @@ html, body{
 .main-container > .left-container > .grid-container > .pokemon-box > .pokemon-content-up > .name-sex>.poke-name {
     font-size: 2.5rem;
     color: white;
-    font-family: "Pixelify Sans", sans-serif;
+    font-family: var(--main-font-family);
     text-shadow: 1px 1px 2px black;
 }
 
@@ -193,7 +225,7 @@ html, body{
 }
 
 .poke-lvl {
-    font-family: "Pixelify Sans", sans-serif;
+    font-family: var(--main-font-family);
     color: #fff;
     font-size: 1.6rem;
     font-style: italic;
@@ -214,7 +246,7 @@ html, body{
 }
 
 .hp-text {
-    font-family: "Pixelify Sans", sans-serif;
+    font-family: var(--main-font-family);
     font-size: 20px;
     font-style: italic;
     color: white;
@@ -237,20 +269,18 @@ html, body{
     align-content: center;
 }
 .main-container > .left-container > .menu > #choose-a-pokemon-box > p{
-    font-family: "Pixelify Sans", sans-serif;
+    font-family: var(--main-font-family);
     font-size: 2.5rem;
 }
 .main-container > .left-container > .menu > #bottons{
     display: flex;
+    gap: 15px;
+    margin-left: auto;
+    padding-right: 1.5rem;
 
 }
-.main-container > .left-container > .menu > #bottons>  #close-x {
-    font-family: "Pixelify Sans", sans-serif;
-    font-size: 5rem;
-    color: red;
+
+.main-container > .left-container > .menu > #bottons > img:hover{
+    transform: scale(1.1);
 }
-.main-container > .left-container > .menu > #bottons>  #back{
-    font-family: "Pixelify Sans", sans-serif;
-    font-size: 3rem;
-    color: rgb(43, 40, 221);
-}
+
