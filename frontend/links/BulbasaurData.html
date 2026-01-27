@@ -10,7 +10,9 @@
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
         <link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400..700&display=swap" rel="stylesheet">
 
-        <link rel="stylesheet" href="../css/style.css">
+        <link rel="stylesheet" href="../../frontend/css/dataStyle.css">
+        <link rel="icon" href="../../frontend/assets/bulbasaur-pixel.png" type="image/png">
+
     
 </head>
 <body>
@@ -36,11 +38,11 @@
                     <div id="name-and-gender">
                         <img src="../../frontend/assets/pokeball-pixel.png" alt="a pokeball image"> <!--El ../../ es para que llegue a la primera carpeta-->
                         <span class="pokemon-name">Bulbasaur</span>
-                        <img src="../../frontend/assets/gender-fem.png" alt="a female simbol" id="simbol-gender">
+                        <img src="../../frontend/assets/gender-masc.png" alt="a female simbol" id="simbol-gender">
                     </div>
                     <div id="level">
                         <p class="pokemon-level">    
-                            <span class="lv."><b>Lv.</b></span>100
+                            <span class="lv."><b>Lv.</b></span>14
                         </p>
                     </div>
                     <img src="../../frontend/assets/hp-bar.png" alt="a hp bar image" id="hp-bar">
@@ -52,7 +54,7 @@
                             1) Una capa negra opaca para que resalte la imagen principal.
                             2) La imagen del pokemon. Todas deben ser del mismo tamaño.
                 -->
-                <div class="pokemon-img-container">
+                <div class="pokemon-img-container1">
                     <div id="black-layer"></div>
                     <img src="../../frontend/assets/bulbasaur.png" alt="a bulbasaur image">
                 </div>
@@ -72,129 +74,20 @@
                       Al presionar con alguno debe redirigir a los datos del pokemon manteniendo la estructura de la derecha.
                     Todavía no está lista la clase "pokemon-content"  
                 -->
-                <nav class="grid-container">
+                <nav class="data-container">
+                    <div class="data">
+                        <img src="../../frontend/assets/bulbasaur-pixel.png" alt="a bulbasaur pixel photo">
+                        <p>
+                            <span>Nombre: </span>Bulbasaur. <br><br>
+                            <span>Sexo: </span>Macho. <br><br>
+                            <span>Puntos de vida: </span>100 <br><br>
+                            <span>Tipo: </span><span id="planta"">Planta</span> <span id="veneno">Veneno</span><br><br>
+                            <span>Naturaleza: </span>Tranquilo. <br><br>
+                            <span>Descripción: </span>Bulbasaur es un pokémon tranquilo y alegre.
 
-                    <!--1: Bulbasaur-->
-                    <a href="../frontend/links/BulbasaurData.html">
-                        <div class="pokemon-box" id="1" title="Seleccionar a Bulbasaur">
-                            <div class="pokemon-content-up">
-                                <img src="../../frontend/assets/bulbasaur-pixel.png" alt="bulbasaur">
-
-                                <div class="name-sex">
-                                    <span class="poke-name">Bulbasaur</span>
-                                    <img src="../../frontend/assets/gender-fem.png" alt="gender-fem" class="sex-icon">
-                                </div>
-                            </div>
-
-                            <div class="pokemon-content-down">
-                                <span class="poke-lvl">Nv. 100</span>
-                                <div class="hp-container">
-                                    <img src="../../frontend/assets/hp-bar.png" alt="hp bar" class="hp-bar-img">
-                                    <span class="hp-text">100/100</span>
-                                </div>
-                            </div>
-                        </div>
-                    </a>
-                    
-                    <!--2: Totodile-->
-                    <a href="../../frontend/links/TotodileData.html">
-                        <div class="pokemon-box" id="2" title="Seleccionar a Totodile">
-                            <div class="pokemon-content-up">
-                                <img src="../../frontend/assets/totodile-pixel.png" alt="a totodile photo">
-
-                                <div class="name-sex">
-                                    <span class="poke-name">Totodile</span>
-                                    <img src="../../frontend/assets/gender-masc.png" alt="sex" class="sex-icon">
-                                </div>
-                            </div>
-
-                            <div class="pokemon-content-down">
-                                <span class="poke-lvl">Nv. 100</span>
-                                <div class="hp-container">
-                                    <img src="../../frontend/assets/hp-bar.png" alt="hp bar" class="hp-bar-img">
-                                    <span class="hp-text">100/100</span>
-                                </div>
-                            </div>
-                        </div>
-
-                    </a>
-                    
-
-                    <!--3: Luxray-->
-                    <a href="../../frontend/links/LuxrayData.html">
-                        <div class="pokemon-box" id="3" title="Seleccionar a Luxray">
-                            <div class="pokemon-content-up">
-                                <img src="../../frontend/assets/luxray-pixel.png" alt="a luxray photo">
-
-                                <div class="name-sex">
-                                    <span class="poke-name">Luxray</span>
-                                    <img src="../../frontend/assets/gender-masc.png" alt="sex" class="sex-icon">
-                                </div>
-                            </div>
-
-                            <div class="pokemon-content-down">
-                                <span class="poke-lvl">Nv. 100</span>
-                                <div class="hp-container">
-                                    <img src="../../frontend/assets/hp-bar.png" alt="hp bar" class="hp-bar-img">
-                                    <span class="hp-text">100/100</span>
-                                </div>
-                            </div>
-                        </div>
-
-                    </a>
-                    <!--4: Kadabra <3-->
-                    <a href="../../frontend/links/KadabraData.html">
-                        <div class="pokemon-box" id="4" title="Seleccionar a Kadabra">
-                            <div class="pokemon-content-up">
-                                <img src="../../frontend/assets/kadabra-pixel.png" alt="a kadabra photo">
-
-                                <div class="name-sex">
-                                    <span class="poke-name">Kadabra</span>
-                                    <img src="../../frontend/assets/gender-masc.png" alt="sex" class="sex-icon">
-                                </div>
-                            </div>
-
-                            <div class="pokemon-content-down">
-                                <span class="poke-lvl">Nv. 100</span>
-                                <div class="hp-container">
-                                    <img src="../../frontend/assets/hp-bar.png" alt="hp bar" class="hp-bar-img">
-                                    <span class="hp-text">100/100</span>
-                                </div>
-                            </div>
-                        </div>
-                    </a>
-                    
-                    <!--5: Chimchar-->
-                    <a href="../../frontend/links/ChimcharData.html">
-                        <div class="pokemon-box" id="5" title="Seleccionar a Chimchar">
-                            <div class="pokemon-content-up">
-                                <img src="../../frontend/assets/chimchar-pixel.png" alt="a chimchar photo">
-
-                                <div class="name-sex">
-                                    <span class="poke-name">Chimchar</span>
-                                    <img src="../../frontend/assets/gender-fem.png" alt="sex" class="sex-icon">
-                                </div>
-                            </div>
-
-                            <div class="pokemon-content-down">
-                                <span class="poke-lvl">Nv. 100</span>
-                                <div class="hp-container">
-                                    <img src="../../frontend/assets/hp-bar.png" alt="hp bar" class="hp-bar-img">
-                                    <span class="hp-text">100/100</span>
-                                </div>
-                            </div>
-                        </div>                    
-
-                    </a>                    
-
-                    <!--Pokemon invisible-->
-
-                    <div class="pokemon-box" title="Añadir pokemon">
-                        
-                        <div class="pokemon-content-up" id="6">
-                        <!--<img src="../frontend/assets/ekans.png" alt="a ekans photo">--> 
-                        </div>
+                        </p>
                     </div>
+                  
 
                 </nav>
 
@@ -204,12 +97,12 @@
                 -->
                 <nav class="menu">
                     <div id="choose-a-pokemon-box">
-                        <p>Escoge un pokemon</p>
+                        <p>Datos de Bulbasaur</p>
                     </div>
 
                     <div id="bottons">
-                        <img id="close-botton" src="../../frontend/assets/close-botton.png" alt="a close botton" title="Cancelar">
-                        <img id="back-botton" src="../../frontend/assets/back-botton.png" alt=" a back botton" title="Ver datos">
+                        <a href="../../frontend/PrincipalPage.html"><img id="close-botton" src="../../frontend/assets/close-botton.png" alt="a close botton" title="Volver al menú / Cancelar"></a>
+                        <a href="../../frontend/links/BulbasaurData.html"><img id="back-botton" src="../../frontend/assets/back-botton.png" alt=" a back botton" title="Ver datos"></a>
                     </div>
                 </nav>
         

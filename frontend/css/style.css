@@ -118,7 +118,7 @@ Animación de los pokemons ajsdh para que "floten"
 
 /*------Sección de la imagen*/
 /*FONDO PARA LOS SIGUIENTES POKEMONS: Totodile, Bulbasaur y Chimchar*/
-.pokemon-img-container {
+.pokemon-img-container1 {
     flex-grow: 1;
     display: flex;
     justify-content: center;
@@ -127,12 +127,13 @@ Animación de los pokemons ajsdh para que "floten"
     overflow: hidden;
     background-image: url(../assets/fondo-pokemon.jpg);
     background-size: cover;
+    background-position: center;
     position: absolute;
     width: 45%;
     height: 100%;
 }
 
-.pokemon-img-container > #black-layer{
+.pokemon-img-container1 > #black-layer{
     width: 100%;
     height: 100%;
     position: absolute;
@@ -142,44 +143,14 @@ Animación de los pokemons ajsdh para que "floten"
     background-color: #0004;
 }
 
-.pokemon-img-container > img {
+.pokemon-img-container1 > img {
     width: 85%; 
     height: 85%; 
     object-fit: contain;
     position: relative;
     z-index: 2;
 }
-/*FONDO PARA LOS SIGUIENTES POKEMONS: Luxray y Kadabra*/
-.pokemon-img-container2 {
-    flex-grow: 1;
-    display: flex;
-    justify-content: center;
-    align-items: flex-end;
-    padding: 20px;
-    overflow: hidden;
-    background-image: url(../../frontend/assets/fondo-pokemon2.jpg);
-    background-size: cover;
-    position: absolute;
-    width: 45%;
-    height: 100%;
-}
-.pokemon-img-container2 > #black-layer{
-    width: 100%;
-    height: 100%;
-    position: absolute;
-    top: 0;
-    left: 0;
-    z-index: 1;
-    background-color: #0004;
-}
 
-.pokemon-img-container2 > img {
-    width: 88%; 
-    height: 88%; 
-    object-fit: contain;
-    position: relative;
-    z-index: 2;
-}
 
 
 /*LEEEEFFFTTTTTTTTTTTTTT*/
@@ -337,8 +308,13 @@ Animación de los pokemons ajsdh para que "floten"
     padding-right: 1.5rem;
 
 }
+.main-container > .left-container > .menu > #bottons > a > img {
+    width: 4.6rem; 
+    height: 4.8rem; 
+    cursor: pointer;
+}
 
-.main-container > .left-container > .menu > #bottons > img:hover{
+.main-container > .left-container > .menu > #bottons > a > img:hover{
     transform: scale(1.1);
 }
 
