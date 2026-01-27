@@ -117,6 +117,7 @@ Animación de los pokemons ajsdh para que "floten"
 }
 
 /*------Sección de la imagen*/
+/*FONDO PARA LOS SIGUIENTES POKEMONS: Totodile, Bulbasaur y Chimchar*/
 .pokemon-img-container {
     flex-grow: 1;
     display: flex;
@@ -129,9 +130,8 @@ Animación de los pokemons ajsdh para que "floten"
     position: absolute;
     width: 45%;
     height: 100%;
-
-    
 }
+
 .pokemon-img-container > #black-layer{
     width: 100%;
     height: 100%;
@@ -143,8 +143,39 @@ Animación de los pokemons ajsdh para que "floten"
 }
 
 .pokemon-img-container > img {
-    width: 80%; 
-    height: 80%; 
+    width: 85%; 
+    height: 85%; 
+    object-fit: contain;
+    position: relative;
+    z-index: 2;
+}
+/*FONDO PARA LOS SIGUIENTES POKEMONS: Luxray y Kadabra*/
+.pokemon-img-container2 {
+    flex-grow: 1;
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    padding: 20px;
+    overflow: hidden;
+    background-image: url(../../frontend/assets/fondo-pokemon2.jpg);
+    background-size: cover;
+    position: absolute;
+    width: 45%;
+    height: 100%;
+}
+.pokemon-img-container2 > #black-layer{
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 1;
+    background-color: #0004;
+}
+
+.pokemon-img-container2 > img {
+    width: 88%; 
+    height: 88%; 
     object-fit: contain;
     position: relative;
     z-index: 2;
@@ -172,7 +203,13 @@ Animación de los pokemons ajsdh para que "floten"
 
 }
 /*Cuadricula grid: Contenedores de los pokemons*/
-.main-container > .left-container > .grid-container > .pokemon-box{
+.main-container > .left-container > .grid-container > a {
+    text-decoration: none;
+    display: flex;
+    width: 100%;
+    height: 100%;
+}
+.main-container > .left-container > .grid-container > a > .pokemon-box{
     background-color: #18e0f62b;
     border-radius: 60px;
     border-top-left-radius: 10px;
@@ -180,41 +217,44 @@ Animación de los pokemons ajsdh para que "floten"
     border: 4px solid #18dfe6;
     cursor:  pointer;
     padding-left: 20px;
+    flex-grow: 1;
 }
-.main-container > .left-container > .grid-container > .pokemon-box:hover{
+.main-container > .left-container > .grid-container > a > .pokemon-box:hover{
     background-color: #18e0f691;
     border: 5px solid #5d6264;
     transform: scale(1.02);
 }
 
+
+
 /*Izquierda: parte de arriba de la caja de selección del pokemon*/
 
 
-.main-container > .left-container > .grid-container > .pokemon-box >.pokemon-content-up {
+.main-container > .left-container > .grid-container > a > .pokemon-box >.pokemon-content-up {
     display: flex;
     align-items: center;
     gap: 10px;
     height: 60%;
 }
 
-.main-container > .left-container > .grid-container > .pokemon-box > .pokemon-content-up > img{
+.main-container > .left-container > .grid-container > a > .pokemon-box > .pokemon-content-up > img{
     width: 25%;
     animation: float 2s ease-in-out infinite;
 }
-.main-container > .left-container > .grid-container > .pokemon-box > .pokemon-content-up > .name-sex {
+.main-container > .left-container > .grid-container > a > .pokemon-box > .pokemon-content-up > .name-sex {
     flex-grow: 1;
     display: flex;
     align-items: center;
 }
 
-.main-container > .left-container > .grid-container > .pokemon-box > .pokemon-content-up > .name-sex>.poke-name {
+.main-container > .left-container > .grid-container > a > .pokemon-box > .pokemon-content-up > .name-sex>.poke-name {
     font-size: 2.5rem;
     color: white;
     font-family: var(--main-font-family);
     text-shadow: 1px 1px 2px black;
 }
 
-.main-container > .left-container > .grid-container > .pokemon-box > .pokemon-content-up > .name-sex>.sex-icon {
+.main-container > .left-container > .grid-container > a > .pokemon-box > .pokemon-content-up > .name-sex>.sex-icon {
     width: 12%;
     height: auto;
     padding-left: 10px;
@@ -253,6 +293,24 @@ Animación de los pokemons ajsdh para que "floten"
     margin-top: 2px;
 }
 
+/*---SOLO APLICA AL POKEMON INVISIBLEEEE*/
+.main-container > .left-container > .grid-container {
+    text-decoration: none;
+}
+.main-container > .left-container > .grid-container > .pokemon-box{
+    background-color: #18e0f62b;
+    border-radius: 60px;
+    border-top-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+    border: 4px solid #18dfe6;
+    cursor:  pointer;
+    padding-left: 20px;
+}
+.main-container > .left-container > .grid-container > .pokemon-box:hover{
+    background-color: #18e0f691;
+    border: 5px solid #5d6264;
+    transform: scale(1.02);
+}
 
 /*Izquierda: Menú para retroceder o cancelar*/
 .main-container > .left-container > .menu{
